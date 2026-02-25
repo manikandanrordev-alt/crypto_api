@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  symbol: MyString
+  value: 9.99
+  last_fetched_at: 2026-02-25 12:51:23
+
+two:
+  symbol: MyString
+  value: 9.99
+  last_fetched_at: 2026-02-25 12:51:23
